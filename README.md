@@ -40,7 +40,7 @@ Transforming data into intelligent solutions through AI, Machine Learning, and A
 
 ## 💡 My Journey
 
-I'm **Dr. Pooja Shah**, a Ph.D. in Applied Mathematics and an M.S. student in Data Analytics Engineering at George Mason University.
+I'm **Dr. Pooja Shah**, a Ph.D. in Applied Mathematics and an M.S. in Data Analytics Engineering at George Mason University.
 
 My academic journey began with a strong foundation in mathematics, which shaped my analytical thinking and problem-solving approach. Today, I apply that foundation to **Machine Learning, Artificial Intelligence, Data Science, and Analytics** to develop practical, data-driven solutions for real-world challenges.
 
@@ -75,20 +75,20 @@ My work spans predictive modeling, statistical analysis, optimization, healthcar
 ## 🎓 Education
 
 ### 🎓 George Mason University
-**M.S. in Data Analytics Engineering** *(Expected: December 2026)*  
+**M.S. in Data Analytics Engineering** *(December 2026)*  
 📍 Fairfax, Virginia, USA  
 ⭐ **GPA:** 3.85/4.00
 
 ---
 
 ### 🎓 The Maharaja Sayajirao University of Baroda
-**Ph.D. in Applied Mathematics** *(2023)*  
+**Ph.D. in Applied Mathematics** *(February 2023)*  
 📍 Vadodara, Gujarat, India
 
 ---
 
 ### 🎓 The Maharaja Sayajirao University of Baroda
-**M.Sc. in Applied Mathematics** *(2013)*  
+**M.Sc. in Applied Mathematics** *(May 2013)*  
 📍 Vadodara, Gujarat, India
 
 ---
@@ -294,7 +294,7 @@ My research focuses on **Machine Learning, Artificial Intelligence, Applied Math
 
 ## 📊 Accounting Intern
 ### George Mason University – Fiscal Services
-*2026 – Present*
+*January 2026 – May 2026*
 
 - 📊 Analyzed financial and operational data to support university business processes and reporting.
 - 📈 Automated data validation and reporting workflows using Excel, SQL, and analytical tools.
